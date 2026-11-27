@@ -1,0 +1,14 @@
+# Build output
+out/
+*.class
+*.jar
+
+# Saved games
+*.ser
+*.sav
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
